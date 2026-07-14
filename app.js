@@ -1,7 +1,7 @@
 async function getWeatherData(cityToFetch){
 
     try{
-    const response = await fetch(`https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${cityToFetch}?key=EFJ4UX4FGB7CDQ65NEAQ7C8GK`, {mode: 'cors'});
+    const response = await fetch(`https://weather-forecast-proxy.tomas-torres5876.workers.dev/?city=${encodeURIComponent(cityToFetch)}`, {mode: 'cors'});
     const cityData = await response.json()
 
 
